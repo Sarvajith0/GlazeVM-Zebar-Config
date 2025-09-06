@@ -1,0 +1,8 @@
+[2m2025-09-06T13:02:29.238684Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m No common ancestor between containers.
+[2m2025-09-06T13:25:00.680102Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected key at line 158 column 5, while parsing a block mapping
+[2m2025-09-06T13:26:17.285296Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected '-' indicator at line 180 column 3, while parsing a block collection at line 166 column 3
+[2m2025-09-06T13:27:49.258331Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected '-' indicator at line 180 column 3, while parsing a block collection at line 166 column 3
+[2m2025-09-06T13:29:43.090573Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m Failed to execute 'wt'.
+
+Error: The operation was canceled by the user. (0x800704C7)
+[2m2025-09-06T13:33:24.579241Z[0m [31mERROR[0m [2mglazewm[0m[2m:[0m did not find expected '-' indicator at line 157 column 4, while parsing a block collection at line 134 column 3
